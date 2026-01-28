@@ -1,0 +1,3 @@
+Login page: email+password, login button, forgot password link, clean SaaS style
+Dashboard: left sidebar, top bar, 3 KPI cards, chart area, recent activity table
+Settings: profile form, password change form, save button
