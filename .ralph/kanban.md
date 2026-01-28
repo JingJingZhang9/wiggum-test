@@ -1,3 +1,5 @@
+## TASKS
+
 - [ ] **[TASK-001]** Generate UI reference images with NanoBanana (Gemini image)
   - Description:
     - Create a Node.js script at scripts/gen_design_refs.mjs
